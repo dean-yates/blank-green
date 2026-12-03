@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+feed.csv
+feed.manifest.json
+.DS_Store
+
+# build notes, kept local
+PLAN.md
