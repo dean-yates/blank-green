@@ -90,6 +90,15 @@ availability       str  100.0%            95.2%    95.2%           24
 there costs nothing. Marking a field optional is a decision you have to make
 explicitly — the alternative is a report that punishes correct data.
 
+## Where this bites
+
+If you've been on the wrong end of one of these, this is why:
+
+- Everything is green, and the feed is still disapproved.
+- The import says it worked, and the numbers don't add up afterwards.
+- A completeness column reads 100% over a field with nothing in it.
+- Someone asks whether the feed is any good, and nobody can give a straight answer.
+
 ## Same trap, other tools
 
 The mechanism is not a pandas quirk. It is what a conditional percentage means.
